@@ -55,6 +55,7 @@ fun Pantalla6(
         )
     )
 
+    
     Column(
         modifier = Modifier
             .fillMaxSize()

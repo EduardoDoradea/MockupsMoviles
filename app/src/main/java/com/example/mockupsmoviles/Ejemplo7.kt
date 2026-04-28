@@ -44,6 +44,7 @@ class Ejemplo7 : ComponentActivity() {
     }
 }
 
+
 @Preview
 @Composable
 fun Pantalla7(
